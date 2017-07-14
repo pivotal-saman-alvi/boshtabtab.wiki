@@ -1,7 +1,7 @@
 Welcome to the boshtabtab wiki!
 
 Todo:
-
+* test cases
 * refactor - Map commands to functions ex:
 
 ```sh 
