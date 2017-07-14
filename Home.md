@@ -17,3 +17,4 @@ Todo:
 ```
 * Order does not matter (-d or -e can be ANYWHERE)
 * visual feedback when user hits tab
+* sub-options for each command
