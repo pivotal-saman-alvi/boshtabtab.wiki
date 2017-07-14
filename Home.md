@@ -8,7 +8,7 @@ Todo:
 #!/bin/bash
   __-d() {
     getDeployments
->>}
+}
 
   foo="-d"
 
